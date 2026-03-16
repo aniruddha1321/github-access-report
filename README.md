@@ -2,6 +2,10 @@
 
 A Spring Boot service that shows which users have access to which repositories in a GitHub organization.
 
+## Assignment Submission
+
+[Google Doc](https://docs.google.com/document/d/16lhTc_T58-GIyyd9ypK5d-11ChaKT-Zz5ooAT1pMdwk/edit?usp=sharing)
+
 ## What it does
 
 Connects to GitHub, fetches all repositories in an organization, and returns a JSON report showing each user and their access level to every repository.
