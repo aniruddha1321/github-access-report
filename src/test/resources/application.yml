@@ -1,0 +1,9 @@
+github:
+  api:
+    base-url: http://localhost:8089
+    token: test-token-for-unit-tests
+    connect-timeout-seconds: 5
+    read-timeout-seconds: 10
+    max-concurrent-requests: 5
+    retry-attempts: 1
+    retry-backoff-millis: 100

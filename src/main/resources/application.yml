@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: github-access-report
+  codec:
+    max-in-memory-size: 10MB
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=1000,expireAfterWrite=10m
+
+github:
+  api:
+    base-url: https://api.github.com
+    token: 
+    connect-timeout-seconds: 10
+    read-timeout-seconds: 30
+    max-concurrent-requests: 20          # Max parallel requests to GitHub API
+    retry-attempts: 3
+    retry-backoff-millis: 500
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.github.accessreport: INFO
+    org.springframework.web.reactive.function.client: WARN

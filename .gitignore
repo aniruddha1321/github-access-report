@@ -1,0 +1,27 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper (keep if you add it)
+!.mvn/wrapper/maven-wrapper.jar
